@@ -107,3 +107,5 @@ html[data-theme=dark] .login-card{background:rgba(22,26,42,.9);border-color:#252
 html[data-theme=dark] .login-card>p{color:#9aa3b8}
 html[data-theme=dark] .login-logo{background:#fff;border-radius:14px;padding:6px 12px}
 html[data-theme=dark] .login-badge{background:#221f45;color:#bdb4ff}
+
+[data-theme=dark] .raw-json{background:#161a2b;border-color:#2a3047;color:#e6e9f2}

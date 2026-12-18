@@ -18,6 +18,7 @@ export const api={
  deleteRequest:(id,reason)=>request(`/admin/requests/${id}/delete`,{method:'POST',body:JSON.stringify({reason})}),
  deleteLogs:()=>request('/admin/delete-logs'),
  payments:()=>request('/admin/payments'),
+ pennyDropLogs:()=>request('/admin/penny-drop-logs'),
  stampPaperStats:()=>request('/admin/stamp-papers/stats'),
  stampUploadUrls:(numbers)=>request('/admin/stamp-papers/upload-urls',{method:'POST',body:JSON.stringify({numbers})}),
  stampRegister:(numbers)=>request('/admin/stamp-papers/register',{method:'POST',body:JSON.stringify({numbers})}),

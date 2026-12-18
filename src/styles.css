@@ -97,3 +97,5 @@
 .upload-result{display:flex;flex-direction:column;gap:8px}.upload-result .ok{display:flex;align-items:center;gap:8px;margin:0;font-weight:700;color:#13804b}
 .upload-actions{display:flex;justify-content:flex-end}
 .upload-btn{border:0;border-radius:12px;padding:12px 22px;background:#7c5ce6;color:#fff;font-weight:600;font-size:16px;cursor:pointer}.upload-btn:disabled{background:#b3a1f0;cursor:not-allowed}
+
+.raw-json{margin:0;padding:16px;max-height:65vh;overflow:auto;background:#f6f8fc;border:1px solid #e6eaf2;border-radius:12px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12.5px;line-height:1.5;white-space:pre-wrap;word-break:break-word}
